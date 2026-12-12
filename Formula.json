@@ -85,9 +85,7 @@
 {"userIndex":"21","id":"41023qzdkx","name":"定期结算日","formula":"定期结算日qzdkx","remark":"钱庄"},
 {"userIndex":"21","id":"41024qzdkx","name":"活期季末含末日结息","formula":"Math.floor((活期积数qzdkx+活期余额qzdkx)*0.01/90)","remark":"钱庄"},
 {"userIndex":"21","id":"41025qzdkx","name":"旧档补结时排除普通计息","formula":"钱庄日数qzdkx+(1-活期已按季末结息qzdkx)*Math.min(1,活期积数qzdkx)*(1-Math.min(1,钱庄日数qzdkx-Math.floor(钱庄日数qzdkx/90)*90))*(1-Math.min(1,活期待入账qzdkx))","remark":"钱庄"},
-{"userIndex":"21","id":"41026qzdkx","name":"活期入账后余额","formula":"活期余额qzdkx+活期待入账qzdkx+定期待入账本息qzdkx*(1-定期续存qzdkx)","remark":"钱庄"},
-{"userIndex":"21","id":"41027qzdkx","name":"今日活期余额为正","formula":"钱庄日数qzdkx+活期余额qzdkx+活期待入账qzdkx+定期待入账本息qzdkx*(1-定期续存qzdkx)","remark":"钱庄"},
-{"userIndex":"21","id":"41028qzdkx","name":"本日有存款入账","formula":"钱庄日数qzdkx+活期待入账qzdkx+定期待入账本息qzdkx","remark":"钱庄"},
+{"userIndex":"21","id":"41026qzdkx","name":"活期入账后余额","formula":"活期余额qzdkx+活期待入账qzdkx","remark":"钱庄"},
 {"userIndex":"21","id":"41029qzdkx","name":"定期待入账本息","formula":"定期待入账本息qzdkx","remark":"钱庄"},
 {"userIndex":"21","id":"73001qzdkx","name":"行商结算日","formula":"行商结算日qzdkx","remark":"钱庄"},
 {"userIndex":"21","id":"44001qzdkx","name":"行商出资计算","formula":"Math.max(0,Math.floor(Math.min(Math.min(InputNum,PlayerReputation*10),Math.floor((PlayerMoney*100+99)/(100+3*(行商护送qzdkx-行商私军qzdkx))))))","remark":"钱庄"},
@@ -166,8 +164,8 @@
 {"userIndex":"21","id":"48012qzdkx","name":"讨债及已占用私军支数","formula":"Math.max(1,-Math.floor(-待讨欠款qzdkx/20000))+押镖支数qzdkx*Math.min(押镖状态qzdkx,Math.max(0,2-押镖状态qzdkx))+私军支数qzdkx*行商私军qzdkx*行商状态qzdkx*(2-行商状态qzdkx)","remark":"钱庄"},
 {"userIndex":"21","id":"48013qzdkx","name":"私军讨回八成","formula":"Math.floor(待讨欠款qzdkx*0.8)","remark":"钱庄"},
 {"userIndex":"21","id":"48014qzdkx","name":"印子钱本金qzdkx减印子钱金额qzdkx","formula":"印子钱本金qzdkx-(印子钱金额qzdkx)","remark":"钱庄"},
-{"userIndex":"21","id":"48015qzdkx","name":"赖账额","formula":"Math.floor(印子钱本金qzdkx*0.2)","remark":"钱庄"},
-{"userIndex":"21","id":"48016qzdkx","name":"印子钱本金qzdkx减Math.floor(印子钱本金qzdkx*0.2)","formula":"印子钱本金qzdkx-(Math.floor(印子钱本金qzdkx*0.2))","remark":"钱庄"},
+{"userIndex":"21","id":"48015qzdkx","name":"赖账额","formula":"Math.max(0,印子坏账本金快照qzdkx-1)+Math.floor(印子钱本金qzdkx*0.2)*(1-Math.min(1,印子坏账本金快照qzdkx))","remark":"钱庄"},
+{"userIndex":"21","id":"48016qzdkx","name":"印子钱扣除本次坏账后的本金","formula":"印子钱本金qzdkx-账单坏账本金qzdkx","remark":"钱庄"},
 {"userIndex":"21","id":"48017qzdkx","name":"印子钱结算日","formula":"印子钱结算日qzdkx","remark":"钱庄"},
 {"userIndex":"21","id":"71001qzdkx","name":"押镖可签支数","formula":"Math.max(0,Math.min(私军支数qzdkx,Math.floor(PlayerReputation/1000)))","remark":"钱庄"},
 {"userIndex":"21","id":"71002qzdkx","name":"押镖可签","formula":"押镖可签支数qzdkx","remark":"钱庄"},
@@ -192,7 +190,7 @@
 {"userIndex":"21","id":"71024qzdkx","name":"押镖本次待发含当天","formula":"押镖待发qzdkx+押镖支数qzdkx*押镖费率qzdkx*Math.min(1,Math.max(0,押镖期限qzdkx-押镖天数qzdkx))","remark":"钱庄"},
 {"userIndex":"21","id":"71025qzdkx","name":"押镖上趟含末日工钱","formula":"押镖至今qzdkx+押镖支数qzdkx*押镖费率qzdkx*Math.min(1,Math.max(0,押镖期限qzdkx-押镖天数qzdkx))","remark":"钱庄"},
 {"userIndex":"21","id":"71026qzdkx","name":"押镖劲镖含当天工钱","formula":"押镖至今qzdkx+押镖支数qzdkx*押镖费率qzdkx-押镖押金qzdkx","remark":"钱庄"},
-{"userIndex":"21","id":"72001qzdkx","name":"账单坏账本金","formula":"Math.floor(印子钱本金qzdkx*0.2)","remark":"钱庄"},
+{"userIndex":"21","id":"72001qzdkx","name":"印子钱坏账本金快照（加一）","formula":"Math.floor(印子钱本金qzdkx*0.2)+1","remark":"钱庄"},
 {"userIndex":"21","id":"72002qzdkx","name":"本次讨债需要","formula":"Math.max(1,-Math.floor(-待讨欠款qzdkx/20000))","remark":"钱庄"},
 {"userIndex":"21","id":"72003qzdkx","name":"押镖占用支数","formula":"Math.min(私军支数qzdkx,押镖支数qzdkx*Math.min(押镖状态qzdkx,Math.max(0,2-押镖状态qzdkx)))","remark":"钱庄"},
 {"userIndex":"21","id":"72004qzdkx","name":"空闲私军支数","formula":"Math.max(0,私军支数qzdkx-押镖支数qzdkx*Math.min(押镖状态qzdkx,Math.max(0,2-押镖状态qzdkx))-私军支数qzdkx*行商私军qzdkx*行商状态qzdkx*(2-行商状态qzdkx))","remark":"钱庄"},
@@ -207,5 +205,6 @@
 {"userIndex":"21","id":"72013qzdkx","name":"转为坏账的本金","formula":"账单坏账本金qzdkx","remark":"钱庄"},
 {"userIndex":"21","id":"72014qzdkx","name":"押镖账单日","formula":"押镖账单日qzdkx","remark":"钱庄"},
 {"userIndex":"21","id":"72015qzdkx","name":"本次工钱","formula":"账单押镖工钱qzdkx","remark":"钱庄"},
-{"userIndex":"21","id":"72016qzdkx","name":"退回押金","formula":"账单退回押金qzdkx","remark":"钱庄"}
+{"userIndex":"21","id":"72016qzdkx","name":"退回押金","formula":"账单退回押金qzdkx","remark":"钱庄"},
+{"userIndex":"21","id":"41030qzdkx","name":"定期转活期后余额","formula":"活期余额qzdkx+定期待入账本息qzdkx","remark":"钱庄"}
 ]

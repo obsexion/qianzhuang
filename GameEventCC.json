@@ -54,7 +54,7 @@
 {"eventID":"31049qzdkx","weight":"10","else":"0","condition":"","conversation":"21015qzdkx"},
 {"eventID":"31050qzdkx","weight":"10","else":"0","condition":"","conversation":"21001qzdkx"},
 {"eventID":"31053qzdkx","weight":"10","else":"0","condition":"","conversation":"21001qzdkx"},
-{"eventID":"34012qzdkx","weight":"10","else":"0","condition":"","conversation":"24008qzdkx"},
+{"eventID":"34012qzdkx","weight":"10","else":"0","condition":"16/行商状态qzdkx/=/2/0/;16/钱庄日数qzdkx/>//1/73001qzdkx","conversation":"24008qzdkx"},
 {"eventID":"34013qzdkx","weight":"10","else":"0","condition":"","conversation":"24002qzdkx"},
 {"eventID":"34014qzdkx","weight":"10","else":"0","condition":"","conversation":"24010qzdkx"},
 {"eventID":"34015qzdkx","weight":"10","else":"0","condition":"","conversation":"24009qzdkx"},
