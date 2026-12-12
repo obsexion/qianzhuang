@@ -1,0 +1,15 @@
+[
+{"battleID":"10001qzdkx","start":"1","else":"0","once":"0","group":"0","condition":"","event":"37034qzdkx"},
+{"battleID":"10001qzdkx","start":"1","else":"0","once":"0","group":"0","condition":"16/待讨欠款qzdkx/>=/0/0/;16/待讨欠款qzdkx/</50000/0/","event":"37035qzdkx"},
+{"battleID":"10001qzdkx","start":"1","else":"0","once":"0","group":"0","condition":"16/待讨欠款qzdkx/>=/50000/0/;16/待讨欠款qzdkx/</200000/0/","event":"37036qzdkx"},
+{"battleID":"10001qzdkx","start":"1","else":"0","once":"0","group":"0","condition":"16/待讨欠款qzdkx/>=/50000/0/;16/待讨欠款qzdkx/</200000/0/","event":"37037qzdkx"},
+{"battleID":"10001qzdkx","start":"1","else":"0","once":"0","group":"0","condition":"16/待讨欠款qzdkx/>=/200000/0/;16/待讨欠款qzdkx/</500000/0/","event":"37038qzdkx"},
+{"battleID":"10001qzdkx","start":"1","else":"0","once":"0","group":"0","condition":"16/待讨欠款qzdkx/>=/200000/0/;16/待讨欠款qzdkx/</500000/0/","event":"37039qzdkx"},
+{"battleID":"10001qzdkx","start":"1","else":"0","once":"0","group":"0","condition":"16/待讨欠款qzdkx/>=/200000/0/;16/待讨欠款qzdkx/</500000/0/","event":"37040qzdkx"},
+{"battleID":"10001qzdkx","start":"1","else":"0","once":"0","group":"0","condition":"16/待讨欠款qzdkx/>=/500000/0/;16/待讨欠款qzdkx/</1000000/0/","event":"37041qzdkx"},
+{"battleID":"10001qzdkx","start":"1","else":"0","once":"0","group":"0","condition":"16/待讨欠款qzdkx/>=/500000/0/;16/待讨欠款qzdkx/</1000000/0/","event":"37042qzdkx"},
+{"battleID":"10001qzdkx","start":"1","else":"0","once":"0","group":"0","condition":"16/待讨欠款qzdkx/>=/500000/0/;16/待讨欠款qzdkx/</1000000/0/","event":"37043qzdkx"},
+{"battleID":"10001qzdkx","start":"1","else":"0","once":"0","group":"0","condition":"16/待讨欠款qzdkx/>=/1000000/0/","event":"37044qzdkx"},
+{"battleID":"10001qzdkx","start":"1","else":"0","once":"0","group":"0","condition":"16/待讨欠款qzdkx/>=/1000000/0/","event":"37045qzdkx"},
+{"battleID":"10001qzdkx","start":"1","else":"0","once":"0","group":"0","condition":"16/待讨欠款qzdkx/>=/1000000/0/","event":"37046qzdkx"}
+]

@@ -1,0 +1,9 @@
+[
+{"optionID":"10002qzdkx","weight":"10","else":"0","condition":"","conversation":"20001qzdkx"},
+{"optionID":"10003qzdkx","weight":"10","else":"0","condition":"","conversation":"20006qzdkx"},
+{"optionID":"10004qzdkx","weight":"10","else":"0","condition":"","conversation":"21001qzdkx"},
+{"optionID":"10006qzdkx","weight":"10","else":"0","condition":"","conversation":"24001qzdkx"},
+{"optionID":"10008qzdkx","weight":"10","else":"0","condition":"","conversation":"28001qzdkx"},
+{"optionID":"10009qzdkx","weight":"10","else":"0","condition":"","conversation":"26001qzdkx"},
+{"optionID":"10012qzdkx","weight":"10","else":"0","condition":"","conversation":"29701qzdkx"}
+]
